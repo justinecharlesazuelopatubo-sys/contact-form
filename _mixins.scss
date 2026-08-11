@@ -1,0 +1,41 @@
+// ===========================================================
+// Mixins
+// ===========================================================
+@import 'variables';
+
+// Named breakpoint helper.
+// Usage: @include screen(mobile) { ... }
+@mixin screen($breakpoint) {
+  @if $breakpoint == mobile {
+    @media (max-width: $breakpoint-mobile) {
+      @content;
+    }
+  }
+}
+
+// Shrinks the header's heading/paragraph type for small screens.
+@mixin mobile-font {
+  h1 {
+    font-size: 26px;
+  }
+
+  p {
+    font-size: 14px;
+  }
+}
+
+// Tightens up the contact form's spacing for small screens.
+@mixin mobile-form {
+  form {
+    padding: 20px;
+    width: 100%;
+  }
+
+  label {
+    font-size: 14px;
+  }
+
+  button {
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Contact Us</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header>
+  <h1 id="page-heading">Contact Form</h1>
+  <p>Send us a message using the form below.</p>
+</header>
+
+<main class="contact-form">
+  <form id="contact-form" novalidate>
+
+    <label for="name">Name</label>
+    <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name" />
+    <span class="field__error" id="name-error" role="alert"></span>
+
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" />
+    <span class="field__error" id="email-error" role="alert"></span>
+
+    <label for="message">Message</label>
+    <textarea id="message" name="message" placeholder="Write your message..."></textarea>
+    <span class="field__error" id="message-error" role="alert"></span>
+
+    <button type="submit">Send Message</button>
+
+    <p id="confirmation" role="status" aria-live="polite"></p>
+
+  </form>
+</main>
+
+<footer>
+  <p>&copy; 2026 My Website. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
